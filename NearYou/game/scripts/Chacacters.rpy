@@ -1,0 +1,1 @@
+default Nikita = Character("Никита")
